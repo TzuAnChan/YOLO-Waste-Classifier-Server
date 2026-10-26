@@ -1,0 +1,70 @@
+flowchart TD
+    A[App.tsx 主應用程式] --> B{頁面狀態判斷}
+    B -->|currentPage = 'main'| C[主畫面]
+    B -->|currentPage = 'settings'| D[設定畫面]
+    
+    subgraph "主畫面結構"
+        C --> E[Header 標題區域]
+        C --> F[ScrollView 內容區域]
+        
+        E --> E1[UltraThink 標題]
+        E --> E2[設定按鈕]
+        E --> E3[連線健康檢查按鈕]
+        
+        F --> F1[ImagePickerComponent 圖片選擇]
+        F --> F2[ImagePreview 圖片預覽]
+        F --> F3[分類按鈕]
+        F --> F4[ProgressIndicator 進度條]
+        F --> F5[ErrorDisplay 錯誤顯示]
+        F --> F6[LoadingSpinner 載入動畫]
+        F --> F7[ResultCard 結果展示]
+        F --> F8[使用說明]
+    end
+    
+    subgraph "設定畫面"
+        D --> D1[返回按鈕]
+        D --> D2[SettingsScreen 組件]
+    end
+    
+    subgraph "狀態管理 Hook"
+        G[useYOLOClassification Hook] --> G1[selectedImage 選中圖片]
+        G --> G2[classifying 分類中狀態]
+        G --> G3[progress 進度]
+        G --> G4[error 錯誤]
+        G --> G5[serverHealthy 服務器狀態]
+        G --> G6[result 結果]
+        G --> G7[各種操作函數]
+    end
+    
+    subgraph "主要操作流程"
+        H[用戶選擇圖片] --> I[handleImageSelected]
+        I --> J[setSelectedImage 更新狀態]
+        J --> K[圖片預覽顯示]
+        K --> L[用戶點擊分類按鈕]
+        L --> M{canClassify 檢查}
+        M -->|可以分類| N[handleClassifyImage]
+        M -->|不可分類| O[按鈕禁用]
+        N --> P[classifyImage 執行分類]
+        P --> Q[顯示進度/載入]
+        Q --> R{分類結果}
+        R -->|成功| S[顯示 ResultCard]
+        R -->|失敗| T[顯示 ErrorDisplay]
+    end
+    
+    subgraph "輔助功能"
+        U[服務器健康檢查] --> V[checkServerHealth]
+        V --> W[更新 serverHealthy 狀態]
+        X[清除圖片] --> Y[handleClearImage]
+        Y --> Z[setSelectedImage null]
+    end
+    
+    C -.-> G
+    F1 -.-> H
+    F3 -.-> L
+    E3 -.-> U
+    F2 -.-> X
+    
+    style A fill:#e1f5fe
+    style G fill:#f3e5f5
+    style H fill:#e8f5e8
+    style P fill:#fff3e0

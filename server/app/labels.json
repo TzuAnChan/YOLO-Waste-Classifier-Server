@@ -1,0 +1,228 @@
+[
+
+  {
+
+    "id": "general_trash",
+
+    "class_name_en": "general trash",
+
+    "display_name_zh": "一般垃圾",
+
+    "bin_category": "一般垃圾",
+
+    "recyclable": false,
+
+    "description": "無法回收或分類的混合垃圾"
+
+  },
+
+  {
+
+    "id": "glass_bottle",
+
+    "class_name_en": "glass bottle",
+
+    "display_name_zh": "玻璃瓶",
+
+    "bin_category": "資源回收-玻璃",
+
+    "recyclable": true,
+
+    "description": "清空瓶內液體後回收，玻璃可無限次回收再利用"
+
+  },
+
+  {
+
+    "id": "plastic_bottle",
+
+    "class_name_en": "plastic bottle",
+
+    "display_name_zh": "塑膠瓶",
+
+    "bin_category": "資源回收-塑膠",
+
+    "recyclable": true,
+
+    "description": "清洗後壓扁回收，移除瓶蓋與標籤效果更佳"
+
+  },
+
+  {
+
+    "id": "plastics",
+
+    "class_name_en": "plastics",
+
+    "display_name_zh": "塑膠製品",
+
+    "bin_category": "資源回收-塑膠",
+
+    "recyclable": true,
+
+    "description": "各種塑膠材質製品，清潔無污染後可回收"
+
+  },
+
+  {
+
+    "id": "styrofoam",
+
+    "class_name_en": "styrofoam",
+
+    "display_name_zh": "保麗龍",
+
+    "bin_category": "資源回收-塑膠",
+
+    "recyclable": true,
+
+    "description": "清潔後可回收，部分地區設有保麗龍專用回收點"
+
+  },
+
+  {
+
+    "id": "tetra_pak",
+
+    "class_name_en": "tetra pak",
+
+    "display_name_zh": "利樂包",
+
+    "bin_category": "資源回收-紙類",
+
+    "recyclable": true,
+
+    "description": "清洗後壓扁回收，紙盒內層有鋁箔與塑膠需特殊處理"
+
+  },
+
+  {
+
+    "id": "can",
+
+    "class_name_en": "can",
+
+    "display_name_zh": "鋁罐",
+
+    "bin_category": "資源回收-金屬",
+
+    "recyclable": true,
+
+    "description": "清空內容物後壓扁回收，鋁罐可無限次回收再利用"
+
+  },
+
+  {
+
+    "id": "corrugated_box",
+
+    "class_name_en": "corrugated box",
+
+    "display_name_zh": "瓦楞紙箱",
+
+    "bin_category": "資源回收-紙類",
+
+    "recyclable": true,
+
+    "description": "拆解壓平後回收，移除膠帶與標籤效果更佳"
+
+  },
+
+  {
+
+    "id": "folding_carton",
+
+    "class_name_en": "folding carton",
+
+    "display_name_zh": "紙盒",
+
+    "bin_category": "資源回收-紙類",
+
+    "recyclable": true,
+
+    "description": "展開壓平後回收，保持乾燥清潔"
+
+  },
+
+  {
+
+    "id": "newspaper",
+
+    "class_name_en": "newspaper",
+
+    "display_name_zh": "報紙",
+
+    "bin_category": "資源回收-紙類",
+
+    "recyclable": true,
+
+    "description": "報紙是優質回收紙類，保持乾燥避免污染"
+
+  },
+
+  {
+
+    "id": "magazine",
+
+    "class_name_en": "magazine",
+
+    "display_name_zh": "雜誌",
+
+    "bin_category": "資源回收-紙類",
+
+    "recyclable": true,
+
+    "description": "紙質雜誌可回收，移除塑膠封套效果更佳"
+
+  },
+
+  {
+
+    "id": "book",
+
+    "class_name_en": "book",
+
+    "display_name_zh": "書本",
+
+    "bin_category": "資源回收-紙類",
+
+    "recyclable": true,
+
+    "description": "紙質書籍可回收，移除硬質封面與塑膠護套效果更佳"
+
+  },
+
+  {
+
+    "id": "paper_cup",
+
+    "class_name_en": "paper cup",
+
+    "display_name_zh": "紙杯",
+
+    "bin_category": "紙容器",
+
+    "recyclable": false,
+
+    "description": "紙杯內有塑膠淋膜難以分離，通常無法回收"
+
+  },
+
+  {
+
+    "id": "paper_container",
+
+    "class_name_en": "paper container",
+
+    "display_name_zh": "紙容器",
+
+    "bin_category": "紙容器",
+
+    "recyclable": true,
+
+    "description": "清潔後可回收，避免油污與食物殘渣"
+
+  }
+
+]
+
